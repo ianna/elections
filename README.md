@@ -14,6 +14,9 @@ A [volunteer-led Election Committee](election-committee.md) has been formed to p
 
 - Administrative Board - 3 positions
 
+The NumFOCUS governing Board consists of an Administrative Board and a Technical Steering Committee.
+The former group deals with higher-level strategic and administrative decisions, while the latter deals with more hands-on day-to-day technical decisions.
+
 ### Process and timeline
 
 The election process will involve the following phases.
